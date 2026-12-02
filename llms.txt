@@ -14,20 +14,20 @@ Repository: https://github.com/fluyeporlaweb/gh500index
 
 ## Top 20 on 2026-12-02
 
-1. codecrafters-io/build-your-own-x: 566,914 stars (https://github.com/codecrafters-io/build-your-own-x)
-2. sindresorhus/awesome: 546,247 stars (https://github.com/sindresorhus/awesome)
+1. codecrafters-io/build-your-own-x: 566,915 stars (https://github.com/codecrafters-io/build-your-own-x)
+2. sindresorhus/awesome: 546,249 stars (https://github.com/sindresorhus/awesome)
 3. public-apis/public-apis: 502,544 stars (https://github.com/public-apis/public-apis)
-4. morluto/rea: 486,685 stars (https://github.com/morluto/rea)
+4. morluto/rea: 486,687 stars (https://github.com/morluto/rea)
 5. freeCodeCamp/freeCodeCamp: 459,848 stars (https://github.com/freeCodeCamp/freeCodeCamp)
-6. EbookFoundation/free-programming-books: 403,017 stars (https://github.com/EbookFoundation/free-programming-books)
+6. EbookFoundation/free-programming-books: 403,018 stars (https://github.com/EbookFoundation/free-programming-books)
 7. openclaw/openclaw: 395,552 stars (https://github.com/openclaw/openclaw)
 8. donnemartin/system-design-primer: 380,044 stars (https://github.com/donnemartin/system-design-primer)
 9. nilbuild/developer-roadmap: 373,192 stars (https://github.com/nilbuild/developer-roadmap)
 10. jwasham/coding-interview-university: 365,318 stars (https://github.com/jwasham/coding-interview-university)
 11. awesome-selfhosted/awesome-selfhosted: 342,455 stars (https://github.com/awesome-selfhosted/awesome-selfhosted)
-12. vinta/awesome-python: 338,498 stars (https://github.com/vinta/awesome-python)
-13. mattpocock/skills: 337,513 stars (https://github.com/mattpocock/skills)
-14. obra/superpowers: 330,979 stars (https://github.com/obra/superpowers)
+12. vinta/awesome-python: 338,499 stars (https://github.com/vinta/awesome-python)
+13. mattpocock/skills: 337,514 stars (https://github.com/mattpocock/skills)
+14. obra/superpowers: 330,978 stars (https://github.com/obra/superpowers)
 15. affaan-m/ECC: 314,868 stars (https://github.com/affaan-m/ECC)
 16. practical-tutorials/project-based-learning: 290,847 stars (https://github.com/practical-tutorials/project-based-learning)
 17. deepseek-ai/deepseek-harness: 290,000 stars (https://github.com/deepseek-ai/deepseek-harness)
@@ -37,6 +37,6 @@ Repository: https://github.com/fluyeporlaweb/gh500index
 
 ## FAQ
 
-Most starred GitHub repository on 2026-12-02: codecrafters-io/build-your-own-x (566,914 stars).
+Most starred GitHub repository on 2026-12-02: codecrafters-io/build-your-own-x (566,915 stars).
 Stars needed for the top 500 on 2026-12-02: 52,601.
 Method: GitHub Search API, sorted by stars; renames are tracked by numeric repo id.
