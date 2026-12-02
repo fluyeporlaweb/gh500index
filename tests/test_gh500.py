@@ -141,15 +141,58 @@ class TestGh500(unittest.TestCase):
         self.assertEqual(gh500.clip("a|b"), "a/b")
         self.assertEqual(gh500.clip("corto"), "corto")
 
+    def test_clip_to_table_limit(self):
+        self.assertEqual(len(gh500.clip("x" * 300, gh500.TABLE_CLIP)), gh500.TABLE_CLIP)
+        self.assertEqual(gh500.clip("corto", gh500.TABLE_CLIP), "corto")
+
     def test_end_to_end_two_days(self):
-        self.two_days()
+        # as fetch_top would store it: description clipped to 140 before it reaches data/
+        stored_desc = gh500.clip("x" * 200, 140)
+        day1 = [
+            make_repo(1, "owner/alpha", 1000),
+            make_repo(2, "owner/beta", 900),
+            make_repo(3, "owner/gamma", 800),
+            make_repo(4, "owner/delta", 700),
+            make_repo(5, "owner/epsilon", 600),
+        ]
+        day2 = [
+            make_repo(1, "owner/alpha", 1100),
+            make_repo(2, "owner/beta", 950, description=stored_desc),
+            make_repo(3, "owner/gamma", 850),
+            make_repo(4, "owner/delta", 750),
+            make_repo(6, "owner/zeta", 650),
+        ]
+        self.run_day("2026-01-01", day1)
+        self.run_day("2026-01-02", day2)
 
         readme = self.read("README.md")
+        es = self.read("README.es.md")
         self.assertIn("Compared with 2026-01-01", readme)
-        self.assertIn("Qué ha cambiado", self.read("README.es.md"))
+        self.assertIn("Qué ha cambiado", es)
         self.assertIn("GH500 Index", self.read("llms.txt"))
         self.assertIn("owner/zeta", readme)
         self.assertIn("owner/epsilon", readme)
+
+        # legend above the table, then the compact columns, in EN and ES
+        self.assertIn("Legend: **Δ**", readme)
+        self.assertIn("| # | Δ | Repo | Stars | Δ stars | Language | Description |", readme)
+        self.assertIn("Leyenda: **Δ**", es)
+        self.assertIn("| # | Δ | Repo | Estrellas | Δ est. | Lenguaje | Descripción |", es)
+
+        # Δ stars uses arrows when there is data (alpha went 1000 -> 1100)
+        self.assertTrue(("▲" in readme or "▼" in readme), "expected ▲ or ▼ in the readme with two days")
+        self.assertIn("▲100", readme)
+
+        # table description is clipped to TABLE_CLIP with an ellipsis; storage keeps the 140 clip
+        table_desc = gh500.clip(stored_desc, gh500.TABLE_CLIP)
+        self.assertEqual(len(table_desc), gh500.TABLE_CLIP)
+        self.assertIn(table_desc, readme)
+        with open(os.path.join(self.root, "data", "2026-01-02.csv"), encoding="utf-8") as f:
+            csv_desc = [row["description"] for row in csv.DictReader(f) if row["repo"] == "owner/beta"][0]
+        self.assertEqual(csv_desc, stored_desc)
+        self.assertTrue(len(csv_desc) > gh500.TABLE_CLIP)
+        # ES table shows the description too
+        self.assertIn(table_desc, es)
 
         changelog = self.read("CHANGELOG.md")
         self.assertEqual(changelog.count("## 2026-01-0"), 2)
