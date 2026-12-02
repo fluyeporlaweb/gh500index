@@ -1,0 +1,5 @@
+gh500 index ya está en marcha: los 500 repos con más estrellas de github, actualizados cada día, con lo que entra y lo que sale.
+
+hoy: el nº 1 es codecrafters-io/build-your-own-x con 566.914 estrellas. para entrar hay que pasar de 52.601. 62 de los 500 nacieron en 2026.
+
+datos abiertos (csv/json): https://github.com/fluyeporlaweb/gh500index

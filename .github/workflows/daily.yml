@@ -1,0 +1,38 @@
+name: daily
+on:
+  schedule:
+    - cron: "17 3 * * *" # 03:17 UTC, off the hour to avoid the busiest minute
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: gh500-daily
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run the tests
+        run: python -m unittest discover -s tests -v
+      - name: Update the ranking
+        run: python gh500.py
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH500_REPO: ${{ github.repository }}
+      - name: Commit the snapshot
+        run: |
+          git config user.name "gh500-bot"
+          git config user.email "gh500-bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "nothing changed"
+          else
+            git commit -m "daily snapshot $(date -u +%F)"
+            git pull --rebase
+            git push
+          fi

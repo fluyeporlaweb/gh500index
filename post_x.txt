@@ -1,0 +1,5 @@
+GH500 Index is live: the 500 most-starred repos on GitHub, updated every day, with who gets in and who drops out.
+
+Today: #1 is codecrafters-io/build-your-own-x with 566,914 stars. The cut-off for #500 is 52,601. 62 of the 500 were created in 2026.
+
+Open data (CSV/JSON): https://github.com/fluyeporlaweb/gh500index
