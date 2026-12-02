@@ -3,6 +3,7 @@ import csv
 import io
 import json
 import os
+import re
 import sys
 import tempfile
 import unittest
@@ -173,26 +174,40 @@ class TestGh500(unittest.TestCase):
         self.assertIn("owner/zeta", readme)
         self.assertIn("owner/epsilon", readme)
 
-        # legend above the table, then the compact columns, in EN and ES
+        # legend above the table, then the 6 compact columns, in EN and ES (no Description column)
         self.assertIn("Legend: **Δ**", readme)
-        self.assertIn("| # | Δ | Repo | Stars | Δ stars | Language | Description |", readme)
+        self.assertIn("| # | Δ | Repo | Stars | Δ stars | Language |", readme)
         self.assertIn("Leyenda: **Δ**", es)
-        self.assertIn("| # | Δ | Repo | Estrellas | Δ est. | Lenguaje | Descripción |", es)
+        self.assertIn("| # | Δ | Repo | Estrellas | Δ est. | Lenguaje |", es)
+        self.assertNotIn("escription |", readme)
+        self.assertNotIn("escripción |", es)
 
         # Δ stars uses arrows when there is data (alpha went 1000 -> 1100)
         self.assertTrue(("▲" in readme or "▼" in readme), "expected ▲ or ▼ in the readme with two days")
         self.assertIn("▲100", readme)
 
-        # table description is clipped to TABLE_CLIP with an ellipsis; storage keeps the 140 clip
-        table_desc = gh500.clip(stored_desc, gh500.TABLE_CLIP)
-        self.assertEqual(len(table_desc), gh500.TABLE_CLIP)
-        self.assertIn(table_desc, readme)
+        # storage keeps the 140 clip in the CSV
         with open(os.path.join(self.root, "data", "2026-01-02.csv"), encoding="utf-8") as f:
             csv_desc = [row["description"] for row in csv.DictReader(f) if row["repo"] == "owner/beta"][0]
         self.assertEqual(csv_desc, stored_desc)
         self.assertTrue(len(csv_desc) > gh500.TABLE_CLIP)
-        # ES table shows the description too
-        self.assertIn(table_desc, es)
+
+        # the description lives only in the link title attribute, never in a table cell
+        table_desc = gh500.clip(stored_desc, gh500.TABLE_CLIP)
+        self.assertIn('owner/beta](https://github.com/owner/beta "%s")' % table_desc, readme)
+        self.assertIn('owner/beta](https://github.com/owner/beta "%s")' % table_desc, es)
+
+        # every row of the main tables fits on one line: after stripping the link
+        # title attributes, exactly 6 cells and no description text as a cell
+        for text in (readme, es):
+            for line in text.splitlines():
+                cells = [c.strip() for c in line.strip().split("|")]
+                if len(cells) >= 2 and cells[0] == "" and cells[1].isdigit():
+                    bare = re.sub(r'(?:"(?:[^"\\]|\\.)*")\)', ")", line)
+                    cells = [c.strip() for c in bare.strip().split("|")]
+                    self.assertEqual(len(cells) - 2, 6, line)  # leading/trailing empty splits
+                    for cell in cells[1:-1]:
+                        self.assertNotIn(table_desc, cell)
 
         changelog = self.read("CHANGELOG.md")
         self.assertEqual(changelog.count("## 2026-01-0"), 2)
@@ -205,6 +220,17 @@ class TestGh500(unittest.TestCase):
 
         self.assertTrue(os.path.exists(os.path.join(self.root, "data", "2026-01-01.csv")))
         self.assertTrue(os.path.exists(os.path.join(self.root, "data", "2026-01-02.csv")))
+
+    def test_title_attribute_escapes_quotes_and_backslashes(self):
+        repos = [make_repo(i, "owner/repo%d" % i, 900 - i) for i in range(1, 6)]
+        repos[0] = make_repo(1, "owner/odd", 900, description='He said "hi" \\ backslash')
+        self.run_day("2026-02-01", repos)
+        line = [l for l in self.read("README.md").splitlines() if l.strip().startswith("| 1 |")][0]
+        # the title attribute survives with escaped quotes/backslashes and the row keeps 6 cells
+        self.assertIn('owner/odd](https://github.com/owner/odd "He said \\"hi\\" \\\\ backslash")', line)
+        bare = re.sub(r'(?:"(?:[^"\\]|\\.)*")\)', ")", line)
+        cells = [c.strip() for c in bare.strip().split("|")]
+        self.assertEqual(len(cells) - 2, 6)
 
     def test_same_day_run_is_idempotent(self):
         self.two_days()

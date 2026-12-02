@@ -48,7 +48,7 @@ def fetch_top(n, token):
     return rank(rows)[:n]
 
 
-TABLE_CLIP = 72  # description column width in the README tables (clip() default 140 is for storage)
+TABLE_CLIP = 72  # description kept as the link-title attribute in the README tables (clip() default 140 is for storage)
 
 
 def clip(text, limit=140):
@@ -128,8 +128,18 @@ def arrow(d):
     return ("▲%d" % d) if d > 0 else (("▼%d" % -d) if d < 0 else "–")
 
 
-def link(r):
+def link(r, title=None):
+    """Markdown link; an optional title becomes the "title" attribute (kept out of the table cells)."""
+    if title:
+        safe = title.replace("\\", "\\\\").replace('"', '\\"')
+        return f'[{r["full_name"]}]({r["url"]} "{safe}")'
     return f"[{r['full_name']}]({r['url']})"
+
+
+def link_with_desc(r):
+    """Repo link carrying the description as a title attribute (not visible in the table)."""
+    desc = (r.get("description") or "").strip()
+    return link(r, clip(desc, TABLE_CLIP)) if desc else link(r)
 
 
 def render_readme(cur, today, prev, prev_date, hist):
@@ -196,15 +206,15 @@ def render_readme(cur, today, prev, prev_date, hist):
     else:
         L += ["## What changed", "", f"First snapshot ({today}). This is day one of the index, so there is nothing to compare yet. Entries, exits and movements start tomorrow and are listed in the [changelog](CHANGELOG.md).", ""]
     L += ["## Most starred GitHub repos: full ranking", "",
-          "Legend: **Δ** = places up (▲) or down (▼) in the ranking since yesterday · **Δ stars** = stars gained (▲) or lost (▼) since yesterday · \"new\" = new in the ranking · 📦 = archived repository.", "",
-          "| # | Δ | Repo | Stars | Δ stars | Language | Description |",
-          "|---:|:--:|---|---:|---:|---|---|"]
+          "Legend: **Δ** = places up (▲) or down (▼) in the ranking since yesterday · **Δ stars** = stars gained (▲) or lost (▼) since yesterday · \"new\" = new in the ranking · 📦 = archived repository. Hover over a repo for its description.", "",
+          "| # | Δ | Repo | Stars | Δ stars | Language |",
+          "|---:|:--:|---|---:|---:|---|"]
     for r in cur:
         m = mv.get(key(r))
         d = arrow(m["d_rank"]) if m else ("new" if prev else "")
         ds = arrow(m["d_stars"]) if m else ""
-        name = link(r) + (" 📦" if r["archived"] else "")
-        L.append(f"| {r['rank']} | {d} | {name} | {fmt(r['stars'])} | {ds} | {r['language']} | {clip(r['description'], TABLE_CLIP)} |")
+        name = link_with_desc(r) + (" 📦" if r["archived"] else "")
+        L.append(f"| {r['rank']} | {d} | {name} | {fmt(r['stars'])} | {ds} | {r['language']} |")
     L += [
         "",
         "📦 = archived repository. Δ compares with the previous snapshot.",
@@ -292,15 +302,15 @@ def render_readme_es(cur, today, prev, prev_date, hist):
               "- **Más estrellas ganadas:** " + ", ".join(f"{link(r)} +{fes(r['d_stars'])}" for r in gain), ""]
     L += ["## Ranking completo", "",
           "La tabla completa (los 500) está en el [README en inglés](README.md#most-starred-github-repos-full-ranking). Aquí, los 100 primeros.", "",
-          "Leyenda: **Δ** = cuánto sube (▲) o baja (▼) en el ranking desde ayer · **Δ estrellas** = estrellas ganadas (▲) o perdidas (▼) desde ayer · «new» = nuevo en el ranking · 📦 = repo archivado.", "",
-          "| # | Δ | Repo | Estrellas | Δ est. | Lenguaje | Descripción |",
-          "|---:|:--:|---|---:|---:|---|---|"]
+          "Leyenda: **Δ** = cuánto sube (▲) o baja (▼) en el ranking desde ayer · **Δ estrellas** = estrellas ganadas (▲) o perdidas (▼) desde ayer · «new» = nuevo en el ranking · 📦 = repo archivado. Pasa el ratón por un repo para ver su descripción.", "",
+          "| # | Δ | Repo | Estrellas | Δ est. | Lenguaje |",
+          "|---:|:--:|---|---:|---:|---|"]
     for r in cur[:100]:
         m = mv.get(key(r))
         d = arrow(m["d_rank"]) if m else ("new" if prev else "")
         ds = arrow(m["d_stars"]) if m else ""
-        name = link(r) + (" 📦" if r["archived"] else "")
-        L.append(f"| {r['rank']} | {d} | {name} | {fes(r['stars'])} | {ds} | {r['language']} | {clip(r['description'], TABLE_CLIP)} |")
+        name = link_with_desc(r) + (" 📦" if r["archived"] else "")
+        L.append(f"| {r['rank']} | {d} | {name} | {fes(r['stars'])} | {ds} | {r['language']} |")
     L += ["", "📦 = repo archivado. Δ se compara con la foto anterior.", ""]
     L += ["", "## Preguntas frecuentes", "",
           "### ¿Cuáles son los repositorios de GitHub con más estrellas?", "",
