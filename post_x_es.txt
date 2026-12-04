@@ -1,7 +1,7 @@
-gh500 · 2026-12-03
+gh500 · 2026-12-04
 
-entra: KeygraphHQ/shannon (nº 500)
-sale: dbeaver/dbeaver
-más estrellas hoy: stablyai/orca +2.270
+entra: nadie
+sale: nadie
+más estrellas hoy: stablyai/orca +1.819
 
 la lista completa: https://github.com/fluyeporlaweb/gh500index

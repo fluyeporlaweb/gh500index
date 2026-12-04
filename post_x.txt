@@ -1,7 +1,7 @@
-GH500 · 2026-12-03
+GH500 · 2026-12-04
 
-IN: KeygraphHQ/shannon (#500)
-OUT: dbeaver/dbeaver
-Most stars today: stablyai/orca +2,270
+IN: nobody
+OUT: nobody
+Most stars today: stablyai/orca +1,819
 
 Full list: https://github.com/fluyeporlaweb/gh500index
