@@ -2,6 +2,11 @@
 
 Entries, exits and renames of the GH500 Index, newest first. Rebuilt from the daily CSVs in `data/`.
 
+## 2026-12-08
+
+- In: [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) (#99)
+- Out: [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) (was #500)
+
 ## 2026-12-07
 
 - In: [Niko1221/Strata](https://github.com/Niko1221/Strata) (#466), [lukasz-madon/awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job) (#494)

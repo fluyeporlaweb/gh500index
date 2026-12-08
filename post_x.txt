@@ -1,7 +1,7 @@
-GH500 · 2026-12-07
+GH500 · 2026-12-08
 
-IN: Niko1221/Strata (#466), lukasz-madon/awesome-remote-job (#494)
-OUT: debpalash/VoiceStudio, etcd-io/etcd
-Most stars today: stablyai/orca +3,011
+IN: debpalash/VoiceStudio (#99)
+OUT: KeygraphHQ/shannon
+Most stars today: stablyai/orca +3,401
 
 Full list: https://github.com/fluyeporlaweb/gh500index

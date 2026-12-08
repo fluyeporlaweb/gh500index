@@ -1,7 +1,7 @@
-gh500 · 2026-12-07
+gh500 · 2026-12-08
 
-entra: Niko1221/Strata (nº 466), lukasz-madon/awesome-remote-job (nº 494)
-sale: debpalash/VoiceStudio, etcd-io/etcd
-más estrellas hoy: stablyai/orca +3.011
+entra: debpalash/VoiceStudio (nº 99)
+sale: KeygraphHQ/shannon
+más estrellas hoy: stablyai/orca +3.401
 
 la lista completa: https://github.com/fluyeporlaweb/gh500index
