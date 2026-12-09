@@ -1,7 +1,7 @@
-gh500 · 2026-12-08
+gh500 · 2026-12-09
 
-entra: debpalash/VoiceStudio (nº 99)
-sale: KeygraphHQ/shannon
-más estrellas hoy: stablyai/orca +3.401
+entra: KeygraphHQ/shannon (nº 500)
+sale: ionic-team/ionic-framework
+más estrellas hoy: stablyai/orca +3.258
 
 la lista completa: https://github.com/fluyeporlaweb/gh500index

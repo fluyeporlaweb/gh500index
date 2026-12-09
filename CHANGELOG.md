@@ -2,6 +2,11 @@
 
 Entries, exits and renames of the GH500 Index, newest first. Rebuilt from the daily CSVs in `data/`.
 
+## 2026-12-09
+
+- In: [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) (#500)
+- Out: [ionic-team/ionic-framework](https://github.com/ionic-team/ionic-framework) (was #500)
+
 ## 2026-12-08
 
 - In: [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) (#99)

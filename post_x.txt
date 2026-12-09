@@ -1,7 +1,7 @@
-GH500 · 2026-12-08
+GH500 · 2026-12-09
 
-IN: debpalash/VoiceStudio (#99)
-OUT: KeygraphHQ/shannon
-Most stars today: stablyai/orca +3,401
+IN: KeygraphHQ/shannon (#500)
+OUT: ionic-team/ionic-framework
+Most stars today: stablyai/orca +3,258
 
 Full list: https://github.com/fluyeporlaweb/gh500index
