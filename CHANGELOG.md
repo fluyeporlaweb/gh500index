@@ -2,6 +2,11 @@
 
 Entries, exits and renames of the GH500 Index, newest first. Rebuilt from the daily CSVs in `data/`.
 
+## 2026-12-10
+
+- In: none
+- Out: none
+
 ## 2026-12-09
 
 - In: [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) (#500)
