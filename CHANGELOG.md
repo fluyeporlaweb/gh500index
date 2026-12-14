@@ -2,6 +2,11 @@
 
 Entries, exits and renames of the GH500 Index, newest first. Rebuilt from the daily CSVs in `data/`.
 
+## 2026-12-14
+
+- In: [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) (#492)
+- Out: [sickcodes/Docker-OSX](https://github.com/sickcodes/Docker-OSX) (was #500)
+
 ## 2026-12-13
 
 - In: none
