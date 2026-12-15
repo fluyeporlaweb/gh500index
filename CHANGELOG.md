@@ -2,6 +2,12 @@
 
 Entries, exits and renames of the GH500 Index, newest first. Rebuilt from the daily CSVs in `data/`.
 
+## 2026-12-15
+
+- In: none
+- Out: none
+- Renamed: Egonex-AI/Understand-Anything → [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything)
+
 ## 2026-12-14
 
 - In: [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) (#492)

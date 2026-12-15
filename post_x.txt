@@ -1,7 +1,7 @@
-GH500 · 2026-12-14
+GH500 · 2026-12-15
 
-IN: ccch1mneyyy/dsh-Go (#492)
-OUT: sickcodes/Docker-OSX
-Most stars today: stablyai/orca +3,309
+IN: nobody
+OUT: nobody
+Most stars today: stablyai/orca +3,301
 
 Full list: https://github.com/fluyeporlaweb/gh500index
