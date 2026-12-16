@@ -1,7 +1,7 @@
-GH500 · 2026-12-15
+GH500 · 2026-12-16
 
 IN: nobody
 OUT: nobody
-Most stars today: stablyai/orca +3,301
+Most stars today: stablyai/orca +2,129
 
 Full list: https://github.com/fluyeporlaweb/gh500index
