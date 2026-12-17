@@ -1,7 +1,7 @@
-gh500 · 2026-12-16
+gh500 · 2026-12-17
 
-entra: nadie
-sale: nadie
-más estrellas hoy: stablyai/orca +2.129
+entra: storytold/craft-anything (nº 499)
+sale: run-llama/llama_index
+más estrellas hoy: stablyai/orca +2.474
 
 la lista completa: https://github.com/fluyeporlaweb/gh500index

@@ -2,6 +2,11 @@
 
 Entries, exits and renames of the GH500 Index, newest first. Rebuilt from the daily CSVs in `data/`.
 
+## 2026-12-17
+
+- In: [storytold/craft-anything](https://github.com/storytold/craft-anything) (#499)
+- Out: [run-llama/llama_index](https://github.com/run-llama/llama_index) (was #500)
+
 ## 2026-12-16
 
 - In: none

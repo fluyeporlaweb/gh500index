@@ -1,7 +1,7 @@
-GH500 · 2026-12-16
+GH500 · 2026-12-17
 
-IN: nobody
-OUT: nobody
-Most stars today: stablyai/orca +2,129
+IN: storytold/craft-anything (#499)
+OUT: run-llama/llama_index
+Most stars today: stablyai/orca +2,474
 
 Full list: https://github.com/fluyeporlaweb/gh500index
