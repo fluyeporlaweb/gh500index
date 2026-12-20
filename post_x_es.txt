@@ -1,7 +1,7 @@
-gh500 · 2026-12-19
+gh500 · 2026-12-20
 
 entra: nadie
 sale: nadie
-más estrellas hoy: stablyai/orca +2.011
+más estrellas hoy: stablyai/orca +2.267
 
 la lista completa: https://github.com/fluyeporlaweb/gh500index
