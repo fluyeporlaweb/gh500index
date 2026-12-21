@@ -252,7 +252,7 @@ def render_readme(cur, today, prev, prev_date, hist):
         "## Familia Fluye",
         "",
     ] + FAMILY_EN + [
-        "- Follow the daily changes on [X](https://x.com/fluyeporlaweb) and [Telegram](https://t.me/fluyeporlaweb).",
+        "- Follow the daily changes on [X](https://x.com/fluyeporlaweb) and [Telegram](https://t.me/fluyeporlaweb) (+1.900 members).\n- [Fluye Agent Kit Pro](https://fluyeporlaweb.com/kits/?src=github): paid packs of agent skills, design systems and templates.\n- [Sponsored slot in this index](https://fluyeporlaweb.com/sponsor/?src=github): self-serve and async, with public pricing.",
         "",
     ]
     return "\n".join(L)
@@ -321,7 +321,7 @@ def render_readme_es(cur, today, prev, prev_date, hist):
           "Por estrellas totales con la API de búsqueda de GitHub. Una GitHub Action lo ejecuta cada día a las 03:17 UTC y guarda la foto del día en `data/`.", "",
           "### ¿Las estrellas miden calidad?", "",
           "No. Miden atención. Un repo archivado conserva sus estrellas; el índice los marca.", "",
-          "## Familia Fluye", ""] + FAMILY_ES + ["- Los cambios de cada día, en [X](https://x.com/fluyeporlaweb) y en [Telegram](https://t.me/fluyeporlaweb).", ""]
+          "## Familia Fluye", ""] + FAMILY_ES + ["- Los cambios de cada día, en [X](https://x.com/fluyeporlaweb) y en [Telegram](https://t.me/fluyeporlaweb) (+1.900 miembros).\n- [Fluye Agent Kit Pro](https://fluyeporlaweb.com/kits/?src=github): packs de pago con skills para agentes, sistemas de diseño y plantillas.\n- [Hueco patrocinado en este índice](https://fluyeporlaweb.com/sponsor/?src=github): self-serve y asíncrono, con precios públicos.", ""]
     return "\n".join(L)
 
 
