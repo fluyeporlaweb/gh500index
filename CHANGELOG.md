@@ -2,6 +2,11 @@
 
 Entries, exits and renames of the GH500 Index, newest first. Rebuilt from the daily CSVs in `data/`.
 
+## 2026-12-22
+
+- In: [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (#498)
+- Out: [necolas/normalize.css](https://github.com/necolas/normalize.css) (was #500)
+
 ## 2026-12-21
 
 - In: none
