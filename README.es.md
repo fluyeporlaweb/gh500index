@@ -161,3 +161,4 @@ No. Miden atención. Un repo archivado conserva sus estrellas; el índice los ma
 - Sigue las novedades en [X](https://x.com/fluyeporlaweb) y [Telegram](https://t.me/fluyeporlaweb) (+1.900 miembros).
 - Explora el directorio curado de herramientas IA, repos open source y agentes en [fluyeporlaweb.com](https://fluyeporlaweb.com/?src=github).
 - Envía una herramienta o repo en [fluyeporlaweb.com/enviar](https://fluyeporlaweb.com/enviar/?src=github) (cola gratuita para open source, 100 % async).
+- Recursos relacionados: explora el [directorio curado de repositorios open source](https://fluyeporlaweb.com/repos/?src=github), revisado a mano más allá de las estrellas.

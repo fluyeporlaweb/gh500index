@@ -590,3 +590,4 @@ The sum of the stars of the top 500, scaled so that 2026-12-02 equals 100. It ri
 - Follow updates on [X](https://x.com/fluyeporlaweb) and [Telegram](https://t.me/fluyeporlaweb) (+1.900 members).
 - Explore the curated directory of AI tools, open-source repositories, and agents at [fluyeporlaweb.com](https://fluyeporlaweb.com/?src=github).
 - Submit a tool or repository at [fluyeporlaweb.com/enviar](https://fluyeporlaweb.com/enviar/?src=github) (free queue for open source, 100% async).
+- Related resources: browse the [curated directory of open-source repositories](https://fluyeporlaweb.com/repos/?src=github), reviewed by hand beyond raw star counts.

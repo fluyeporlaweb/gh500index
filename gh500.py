@@ -252,7 +252,7 @@ def render_readme(cur, today, prev, prev_date, hist):
         "## Familia Fluye",
         "",
     ] + FAMILY_EN + [
-        "- Follow updates on [X](https://x.com/fluyeporlaweb) and [Telegram](https://t.me/fluyeporlaweb) (+1.900 members).\n- Explore the curated directory of AI tools, open-source repositories, and agents at [fluyeporlaweb.com](https://fluyeporlaweb.com/?src=github).\n- Submit a tool or repository at [fluyeporlaweb.com/enviar](https://fluyeporlaweb.com/enviar/?src=github) (free queue for open source, 100% async).",
+        "- Follow updates on [X](https://x.com/fluyeporlaweb) and [Telegram](https://t.me/fluyeporlaweb) (+1.900 members).\n- Explore the curated directory of AI tools, open-source repositories, and agents at [fluyeporlaweb.com](https://fluyeporlaweb.com/?src=github).\n- Submit a tool or repository at [fluyeporlaweb.com/enviar](https://fluyeporlaweb.com/enviar/?src=github) (free queue for open source, 100% async).\n- Related resources: browse the [curated directory of open-source repositories](https://fluyeporlaweb.com/repos/?src=github), reviewed by hand beyond raw star counts.",
         "",
     ]
     return "\n".join(L)
@@ -321,7 +321,7 @@ def render_readme_es(cur, today, prev, prev_date, hist):
           "Por estrellas totales con la API de búsqueda de GitHub. Una GitHub Action lo ejecuta cada día a las 03:17 UTC y guarda la foto del día en `data/`.", "",
           "### ¿Las estrellas miden calidad?", "",
           "No. Miden atención. Un repo archivado conserva sus estrellas; el índice los marca.", "",
-          "## Familia Fluye", ""] + FAMILY_ES + ["- Sigue las novedades en [X](https://x.com/fluyeporlaweb) y [Telegram](https://t.me/fluyeporlaweb) (+1.900 miembros).\n- Explora el directorio curado de herramientas IA, repos open source y agentes en [fluyeporlaweb.com](https://fluyeporlaweb.com/?src=github).\n- Envía una herramienta o repo en [fluyeporlaweb.com/enviar](https://fluyeporlaweb.com/enviar/?src=github) (cola gratuita para open source, 100 % async).", ""]
+          "## Familia Fluye", ""] + FAMILY_ES + ["- Sigue las novedades en [X](https://x.com/fluyeporlaweb) y [Telegram](https://t.me/fluyeporlaweb) (+1.900 miembros).\n- Explora el directorio curado de herramientas IA, repos open source y agentes en [fluyeporlaweb.com](https://fluyeporlaweb.com/?src=github).\n- Envía una herramienta o repo en [fluyeporlaweb.com/enviar](https://fluyeporlaweb.com/enviar/?src=github) (cola gratuita para open source, 100 % async).\n- Recursos relacionados: explora el [directorio curado de repositorios open source](https://fluyeporlaweb.com/repos/?src=github), revisado a mano más allá de las estrellas.", ""]
     return "\n".join(L)
 
 
