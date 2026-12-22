@@ -587,6 +587,6 @@ The sum of the stars of the top 500, scaled so that 2026-12-02 equals 100. It ri
 - [awesome-design-stack](https://github.com/fluyeporlaweb/awesome-design-stack): web design resources and AI design tools.
 - [mcp-x-intelligence](https://github.com/fluyeporlaweb/mcp-x-intelligence): X/Twitter research MCP for AI agents.
 - [awesome-webs-utiles](https://github.com/fluyeporlaweb/awesome-webs-utiles): free websites that run in the browser.
-- Follow the daily changes on [X](https://x.com/fluyeporlaweb) and [Telegram](https://t.me/fluyeporlaweb) (+1.900 members).
-- [Fluye Agent Kit Pro](https://fluyeporlaweb.com/kits/?src=github): paid packs of agent skills, design systems and templates.
-- [Sponsored slot in this index](https://fluyeporlaweb.com/sponsor/?src=github): self-serve and async, with public pricing.
+- Follow updates on [X](https://x.com/fluyeporlaweb) and [Telegram](https://t.me/fluyeporlaweb) (+1.900 members).
+- Explore the curated directory of AI tools, open-source repositories, and agents at [fluyeporlaweb.com](https://fluyeporlaweb.com/?src=github).
+- Submit a tool or repository at [fluyeporlaweb.com/enviar](https://fluyeporlaweb.com/enviar/?src=github) (free queue for open source, 100% async).

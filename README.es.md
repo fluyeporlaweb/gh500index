@@ -158,6 +158,6 @@ No. Miden atención. Un repo archivado conserva sus estrellas; el índice los ma
 - [awesome-design-stack](https://github.com/fluyeporlaweb/awesome-design-stack): recursos de diseño web y herramientas de diseño con IA.
 - [mcp-x-intelligence](https://github.com/fluyeporlaweb/mcp-x-intelligence): MCP de investigación en X para agentes de IA.
 - [awesome-webs-utiles](https://github.com/fluyeporlaweb/awesome-webs-utiles): webs útiles y gratis que funcionan en el navegador.
-- Los cambios de cada día, en [X](https://x.com/fluyeporlaweb) y en [Telegram](https://t.me/fluyeporlaweb) (+1.900 miembros).
-- [Fluye Agent Kit Pro](https://fluyeporlaweb.com/kits/?src=github): packs de pago con skills para agentes, sistemas de diseño y plantillas.
-- [Hueco patrocinado en este índice](https://fluyeporlaweb.com/sponsor/?src=github): self-serve y asíncrono, con precios públicos.
+- Sigue las novedades en [X](https://x.com/fluyeporlaweb) y [Telegram](https://t.me/fluyeporlaweb) (+1.900 miembros).
+- Explora el directorio curado de herramientas IA, repos open source y agentes en [fluyeporlaweb.com](https://fluyeporlaweb.com/?src=github).
+- Envía una herramienta o repo en [fluyeporlaweb.com/enviar](https://fluyeporlaweb.com/enviar/?src=github) (cola gratuita para open source, 100 % async).
