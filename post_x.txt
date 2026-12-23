@@ -1,7 +1,7 @@
-GH500 · 2026-12-22
+GH500 · 2026-12-23
 
-IN: sickn33/agentic-awesome-skills (#498)
-OUT: necolas/normalize.css
-Most stars today: stablyai/orca +2,842
+IN: nobody
+OUT: nobody
+Most stars today: stablyai/orca +2,857
 
 Full list: https://github.com/fluyeporlaweb/gh500index
