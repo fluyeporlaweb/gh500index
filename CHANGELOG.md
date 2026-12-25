@@ -2,6 +2,11 @@
 
 Entries, exits and renames of the GH500 Index, newest first. Rebuilt from the daily CSVs in `data/`.
 
+## 2026-12-25
+
+- In: none
+- Out: none
+
 ## 2026-12-24
 
 - In: none

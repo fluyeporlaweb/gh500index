@@ -1,6 +1,6 @@
 # GH500 Index
 
-> The 500 most-starred repositories on GitHub, ranked every day by a GitHub Action, with entries, exits and an index level (base 100 on 2026-12-02). Last update: 2026-12-24.
+> The 500 most-starred repositories on GitHub, ranked every day by a GitHub Action, with entries, exits and an index level (base 100 on 2026-12-02). Last update: 2026-12-25.
 
 Maintainer: fluyeporlaweb (https://x.com/fluyeporlaweb). Collaborations: fluyeporlaweb@gmail.com.
 License: MIT (https://github.com/fluyeporlaweb/gh500index/blob/main/LICENSE).
@@ -12,31 +12,31 @@ Repository: https://github.com/fluyeporlaweb/gh500index
 - Daily CSVs and history: https://github.com/fluyeporlaweb/gh500index/tree/main/data
 - Changelog: https://github.com/fluyeporlaweb/gh500index/blob/main/CHANGELOG.md
 
-## Top 20 on 2026-12-24
+## Top 20 on 2026-12-25
 
-1. codecrafters-io/build-your-own-x: 570,837 stars (https://github.com/codecrafters-io/build-your-own-x)
-2. sindresorhus/awesome: 557,683 stars (https://github.com/sindresorhus/awesome)
-3. morluto/rea: 509,392 stars (https://github.com/morluto/rea)
-4. public-apis/public-apis: 506,137 stars (https://github.com/public-apis/public-apis)
-5. freeCodeCamp/freeCodeCamp: 460,526 stars (https://github.com/freeCodeCamp/freeCodeCamp)
-6. EbookFoundation/free-programming-books: 404,273 stars (https://github.com/EbookFoundation/free-programming-books)
-7. openclaw/openclaw: 396,701 stars (https://github.com/openclaw/openclaw)
-8. donnemartin/system-design-primer: 381,331 stars (https://github.com/donnemartin/system-design-primer)
-9. nilbuild/developer-roadmap: 374,489 stars (https://github.com/nilbuild/developer-roadmap)
-10. jwasham/coding-interview-university: 366,092 stars (https://github.com/jwasham/coding-interview-university)
-11. mattpocock/skills: 356,565 stars (https://github.com/mattpocock/skills)
-12. awesome-selfhosted/awesome-selfhosted: 349,302 stars (https://github.com/awesome-selfhosted/awesome-selfhosted)
-13. obra/superpowers: 343,092 stars (https://github.com/obra/superpowers)
-14. vinta/awesome-python: 342,073 stars (https://github.com/vinta/awesome-python)
-15. affaan-m/ECC: 327,644 stars (https://github.com/affaan-m/ECC)
-16. deepseek-ai/deepseek-harness: 299,617 stars (https://github.com/deepseek-ai/deepseek-harness)
-17. practical-tutorials/project-based-learning: 292,190 stars (https://github.com/practical-tutorials/project-based-learning)
-18. 996icu/996.ICU: 277,186 stars (https://github.com/996icu/996.ICU)
-19. NousResearch/hermes-agent: 275,858 stars (https://github.com/NousResearch/hermes-agent)
-20. trimstray/the-book-of-secret-knowledge: 268,425 stars (https://github.com/trimstray/the-book-of-secret-knowledge)
+1. codecrafters-io/build-your-own-x: 570,992 stars (https://github.com/codecrafters-io/build-your-own-x)
+2. sindresorhus/awesome: 558,219 stars (https://github.com/sindresorhus/awesome)
+3. morluto/rea: 510,331 stars (https://github.com/morluto/rea)
+4. public-apis/public-apis: 506,239 stars (https://github.com/public-apis/public-apis)
+5. freeCodeCamp/freeCodeCamp: 460,553 stars (https://github.com/freeCodeCamp/freeCodeCamp)
+6. EbookFoundation/free-programming-books: 404,317 stars (https://github.com/EbookFoundation/free-programming-books)
+7. openclaw/openclaw: 396,780 stars (https://github.com/openclaw/openclaw)
+8. donnemartin/system-design-primer: 381,421 stars (https://github.com/donnemartin/system-design-primer)
+9. nilbuild/developer-roadmap: 374,544 stars (https://github.com/nilbuild/developer-roadmap)
+10. jwasham/coding-interview-university: 366,122 stars (https://github.com/jwasham/coding-interview-university)
+11. mattpocock/skills: 357,207 stars (https://github.com/mattpocock/skills)
+12. awesome-selfhosted/awesome-selfhosted: 349,613 stars (https://github.com/awesome-selfhosted/awesome-selfhosted)
+13. obra/superpowers: 343,496 stars (https://github.com/obra/superpowers)
+14. vinta/awesome-python: 342,294 stars (https://github.com/vinta/awesome-python)
+15. affaan-m/ECC: 328,423 stars (https://github.com/affaan-m/ECC)
+16. deepseek-ai/deepseek-harness: 300,105 stars (https://github.com/deepseek-ai/deepseek-harness)
+17. practical-tutorials/project-based-learning: 292,266 stars (https://github.com/practical-tutorials/project-based-learning)
+18. 996icu/996.ICU: 277,189 stars (https://github.com/996icu/996.ICU)
+19. NousResearch/hermes-agent: 276,091 stars (https://github.com/NousResearch/hermes-agent)
+20. trimstray/the-book-of-secret-knowledge: 268,696 stars (https://github.com/trimstray/the-book-of-secret-knowledge)
 
 ## FAQ
 
-Most starred GitHub repository on 2026-12-24: codecrafters-io/build-your-own-x (570,837 stars).
-Stars needed for the top 500 on 2026-12-24: 53,652.
+Most starred GitHub repository on 2026-12-25: codecrafters-io/build-your-own-x (570,992 stars).
+Stars needed for the top 500 on 2026-12-25: 53,661.
 Method: GitHub Search API, sorted by stars; renames are tracked by numeric repo id.
