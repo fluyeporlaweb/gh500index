@@ -168,6 +168,9 @@ def render_readme(cur, today, prev, prev_date, hist):
         f"Open data (CSV and JSON), full history in git. Made by [fluyeporlaweb](https://fluyeporlaweb.com/?src=gh500index). "
         f"Main list: [ai-agent-tools](https://github.com/{FLAGSHIP}), a curated directory of open source AI agents, agent skills and MCP servers.",
         "",
+        "> **Sponsors:** support this project or get featured at [fluyeporlaweb.com/sponsor](https://fluyeporlaweb.com/sponsor/).",
+        "> Recommended tool (affiliate link): [Apify GitHub Trending Scraper](https://fluyeporlaweb.com/go/apify-github-trending-scraper/).",
+        "",
         "## Contents",
         "",
         "- [Top GitHub repositories today](#top-github-repositories-today)",
