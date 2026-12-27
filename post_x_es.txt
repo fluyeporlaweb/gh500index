@@ -1,7 +1,7 @@
-gh500 · 2026-12-26
+gh500 · 2026-12-27
 
-entra: nadie
-sale: nadie
-más estrellas hoy: ccch1mneyyy/dsh-Go +2.519
+entra: BaaRai/ARTEX (nº 493)
+sale: jesseduffield/lazydocker
+más estrellas hoy: ccch1mneyyy/dsh-Go +2.059
 
 la lista completa: https://github.com/fluyeporlaweb/gh500index

@@ -2,6 +2,11 @@
 
 Entries, exits and renames of the GH500 Index, newest first. Rebuilt from the daily CSVs in `data/`.
 
+## 2026-12-27
+
+- In: [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) (#493)
+- Out: [jesseduffield/lazydocker](https://github.com/jesseduffield/lazydocker) (was #500)
+
 ## 2026-12-26
 
 - In: none

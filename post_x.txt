@@ -1,7 +1,7 @@
-GH500 · 2026-12-26
+GH500 · 2026-12-27
 
-IN: nobody
-OUT: nobody
-Most stars today: ccch1mneyyy/dsh-Go +2,519
+IN: BaaRai/ARTEX (#493)
+OUT: jesseduffield/lazydocker
+Most stars today: ccch1mneyyy/dsh-Go +2,059
 
 Full list: https://github.com/fluyeporlaweb/gh500index
