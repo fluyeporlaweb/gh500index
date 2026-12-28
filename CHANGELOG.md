@@ -2,6 +2,11 @@
 
 Entries, exits and renames of the GH500 Index, newest first. Rebuilt from the daily CSVs in `data/`.
 
+## 2026-12-28
+
+- In: none
+- Out: none
+
 ## 2026-12-27
 
 - In: [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) (#493)
