@@ -2,6 +2,12 @@
 
 Entries, exits and renames of the GH500 Index, newest first. Rebuilt from the daily CSVs in `data/`.
 
+## 2026-12-29
+
+- In: none
+- Out: none
+- Renamed: OpenCut-app/OpenCut → [OpenCut-app/editor](https://github.com/OpenCut-app/editor)
+
 ## 2026-12-28
 
 - In: none
