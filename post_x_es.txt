@@ -1,7 +1,7 @@
-gh500 · 2026-12-30
+gh500 · 2026-12-31
 
-entra: nadie
-sale: nadie
-más estrellas hoy: stablyai/orca +2.948
+entra: yetone/magpie (nº 500)
+sale: JetBrains/kotlin
+más estrellas hoy: stablyai/orca +2.737
 
 la lista completa: https://github.com/fluyeporlaweb/gh500index

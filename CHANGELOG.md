@@ -2,6 +2,11 @@
 
 Entries, exits and renames of the GH500 Index, newest first. Rebuilt from the daily CSVs in `data/`.
 
+## 2026-12-31
+
+- In: [yetone/magpie](https://github.com/yetone/magpie) (#500)
+- Out: [JetBrains/kotlin](https://github.com/JetBrains/kotlin) (was #500)
+
 ## 2026-12-30
 
 - In: none

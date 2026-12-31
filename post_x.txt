@@ -1,7 +1,7 @@
-GH500 · 2026-12-30
+GH500 · 2026-12-31
 
-IN: nobody
-OUT: nobody
-Most stars today: stablyai/orca +2,948
+IN: yetone/magpie (#500)
+OUT: JetBrains/kotlin
+Most stars today: stablyai/orca +2,737
 
 Full list: https://github.com/fluyeporlaweb/gh500index
