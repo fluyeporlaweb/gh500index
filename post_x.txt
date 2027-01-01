@@ -1,7 +1,7 @@
-GH500 · 2026-12-31
+GH500 · 2027-01-01
 
-IN: yetone/magpie (#500)
-OUT: JetBrains/kotlin
-Most stars today: stablyai/orca +2,737
+IN: GrowingGit/GitHub-Chinese-Top-Charts (#134)
+OUT: ElemeFE/element
+Most stars today: stablyai/orca +1,574
 
 Full list: https://github.com/fluyeporlaweb/gh500index

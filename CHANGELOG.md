@@ -2,6 +2,11 @@
 
 Entries, exits and renames of the GH500 Index, newest first. Rebuilt from the daily CSVs in `data/`.
 
+## 2027-01-01
+
+- In: [GrowingGit/GitHub-Chinese-Top-Charts](https://github.com/GrowingGit/GitHub-Chinese-Top-Charts) (#134)
+- Out: [ElemeFE/element](https://github.com/ElemeFE/element) (was #499)
+
 ## 2026-12-31
 
 - In: [yetone/magpie](https://github.com/yetone/magpie) (#500)
