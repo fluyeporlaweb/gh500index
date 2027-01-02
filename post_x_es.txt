@@ -1,7 +1,7 @@
-gh500 · 2027-01-01
+gh500 · 2027-01-02
 
-entra: GrowingGit/GitHub-Chinese-Top-Charts (nº 134)
-sale: ElemeFE/element
-más estrellas hoy: stablyai/orca +1.574
+entra: nadie
+sale: nadie
+más estrellas hoy: odysseus-dev/odysseus +1.710
 
 la lista completa: https://github.com/fluyeporlaweb/gh500index

@@ -1,7 +1,7 @@
-GH500 · 2027-01-01
+GH500 · 2027-01-02
 
-IN: GrowingGit/GitHub-Chinese-Top-Charts (#134)
-OUT: ElemeFE/element
-Most stars today: stablyai/orca +1,574
+IN: nobody
+OUT: nobody
+Most stars today: odysseus-dev/odysseus +1,710
 
 Full list: https://github.com/fluyeporlaweb/gh500index
